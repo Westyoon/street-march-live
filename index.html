@@ -1,7 +1,7 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>거리 행진</title><link rel="stylesheet" href="stage.css"></head>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>돌림 노래</title><link rel="stylesheet" href="stage.css"></head>
 <body><main>
-<header><h1>거리 행진</h1><button id="fullscreen">전시 전체 화면 ↗</button></header>
-<section id="screen" aria-label="거리 행진 무대"><canvas aria-label="인물과 행렬"></canvas><p id="idle-prompt" hidden>1번부터 7번까지 숫자 키를 눌러보세요!</p><p id="lyric" lang="ko" hidden></p><div id="credits" aria-label="엔딩 크레딧" hidden><div id="credit-card"></div></div><p id="notice" role="status" hidden></p></section>
+<header><h1>돌림 노래</h1><button id="fullscreen">전시 전체 화면 ↗</button></header>
+<section id="screen" aria-label="돌림 노래 무대"><canvas aria-label="인물과 행렬"></canvas><p id="idle-prompt" hidden>1번부터 7번까지 숫자 키를 눌러보세요!</p><p id="lyric" lang="ko" hidden></p><div id="credits" aria-label="엔딩 크레딧" hidden><div id="credit-card"></div></div><p id="notice" role="status" hidden></p></section>
 <section class="controls" aria-label="관객 조작"><div class="line"><h2>인물 부르기</h2><span>1~7번 · 같은 키로 호출 취소</span></div><div id="keys"></div><p id="count" role="status"></p></section>
 <details><summary>운영 설정</summary><p id="media"></p><label>별도 완성 음원 사용 <input id="track" type="file" accept="audio/*"></label><button id="builtin">기본 합주 사용</button><button id="reset">회차 초기화 (R)</button><p>전체 화면에서는 숫자 키로 인물을 부르세요. Esc로 운영 화면에 돌아옵니다.</p></details>
 </main><script src="show-config.js"></script><script src="src/choreography.js"></script><script src="assets/audio/stems.js"></script><script src="assets/audio/vocals.js"></script><script src="src/ensemble.js"></script><script src="src/app.js"></script></body></html>
